@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/pet-device?username=martinytso&mode=dark&v=2026-11-11" width="100%" alt="Martin  So's code pet" />
 </picture></a>
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+<sub>I build AI tools for national security interests.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=martinytso&mode=light&v=2026-11-11" />
