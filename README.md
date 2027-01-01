@@ -1,24 +1,64 @@
-# 💫 About Me:
-Founder and builder, working on AI-powered analytics tools for national security and real estate applications. MS in Analytics @ Georgia Tech.
+# Martin So
 
-Interested in applying ML in 2 areas:
+**Solutions Architect · Intelligence Analyst · Data Scientist**
+Vancouver, BC · [Portfolio](https://martinytso.github.io/portfolio)
 
-- Real Estate
-- National Security Issues
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-so-a26b88140/)
-
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MartinYTSo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MartinYTSo&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MartinYTSo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build AI tools for defense and national security, and I've spent 9+ years as one of the end users. My current work is decision support for enterprise stakeholders who have to make critical decision in high stakes environments
 
 ---
-[![](https://visitcount.itsvg.in/api?id=MartinYTSo&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I do now
+
+**Solutions Architect, Business Development — Panoptica Technologies** (Jan 2026 – present)
+
+- Designed a sensor-fusion AI platform. The DoD Chief Digital and AI Office (CDAO) selected it competitively for a $5.457B defense technology marketplace.
+- Built working relationships with 35+ DoD personnel: contracting officers, technical advisors and program managers. Follow-on work came from Army Research Labs and intelligence community customers.
+- Raised $105,000 from warm investor networks and the Georgia Tech Venture Fund within three months of kickoff.
+- Wrote 9 defense innovation whitepapers for Army xTech, AFWERX SBIR, SPACEWERX SBIR and the Army Applications Lab.
+
+**Data Analyst — Department of National Defence** (Jan 2026 – present)
+
+- Replaced a legacy stack with lightweight Python services on REST APIs. Container dependencies and storage fell 38%.
+- Redesigned a nested event JSON schema into self-describing objects, so downstream preprocessing is readable by people.
+
+---
+
+## Background
+
+- **Canadian Armed Forces, Intelligence Analyst (2017 – present).** Led 11 junior analysts. Built intelligence collection plans. Produced IPOE and PMESII-ASCOPE assessments. Wrote an ATAK plugin to track hostile movement in GPS-denied, ISR-limited environments.
+- **NATO, Ādaži, Latvia (Dec 2022 – May 2023).** All-source fusion of OSINT, IMINT and HUMINT into a common operating picture for large-scale combat operations. Built enemy courses of action for wargames with NATO staff. Produced battle damage assessments and re-strike recommendations.
+- **Data Integration Systems Specialist, CAF (2025).** Used geospatial ML in ArcGIS Pro to flag anomalies, which cut manual analysis 30%. Built containerized ETL pipelines over 100,000+ records, which cut processing time 25%.
+- **Medical Intelligence Analyst, Bruyère Continuing Care (2022).** Built a live geospatial monitor of the Freedom Convoy blockades near the hospital. It cut potential patient-transfer delays by 40%.
+- **Research Data Analyst, UBC (2021).** Fine-tuned YOLOv4 to classify 245,000+ traffic images. Applied Granger causality to COVID-19 and traffic volume.
+
+**Education:** M.S. Analytics (Data Science), Georgia Tech, Dec 2025 · B.Kin., UBC, Nov 2021
+
+---
+
+## Publications
+
+- Singh, Roy & So. *Zero-Trust Agentic Federated Learning for Secure IoT Defense Systems.* IEEE SATC, 2026.
+- So. [*Leveraging AI agents to accelerate tactical intelligence analysis.*](https://www.hstoday.us/subject-matter-areas/counterterrorism/leveraging-ai-agents-to-accelerate-tactical-intelligence-analysis/) Homeland Security Today, May 2026.
+
+---
+
+## Stack
+
+| | |
+|---|---|
+| **Languages** | Python, R, SQL |
+| **Data** | pandas, NumPy, ETL/ELT design, API integration, ArcGIS Pro / ArcPy |
+| **ML / AI** | PyTorch, TensorFlow, scikit-learn, LangChain, Ollama, AWS SageMaker |
+| **Services** | Flask, FastAPI, Docker, Render |
+| **Tooling** | Git, GitHub Actions, VS Code, Cursor |
+| **Intel / GIS** | ArcGIS AllSource, SitaWare, Palantir Gotham, Power BI, GDELT, Sentinel Hub, Bellingcat toolkit |
+
+---
+
+## Outside work
+
+Proposal reviewer on an AFCEA technology committee. Contributor to Homeland Security Today.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/REPLACE-ME) · [Portfolio](https://martinytso.github.io/portfolio)
